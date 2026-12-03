@@ -34,6 +34,6 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 * [Maker's Asylum](https://github.com/MakersAsylumIndia)
 * [Anool](https://github.com/Anool)
 * [Kiaan Mathew](https://github.com/Kiaan511)
-* Neil Sancheti
+* [Neil Sancheti](https://github.com/NeilOnTop77)
 * Nimai Goenka
 * Pranav Remya Manoj
