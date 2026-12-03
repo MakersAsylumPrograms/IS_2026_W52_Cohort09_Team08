@@ -1,8 +1,15 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## YY COHORT
-## NAME OF PROJECT
+## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 08
+## Nekobot
 
-Describe the project.
+### Problem Statement
+
+A buddy for a desk that keeps one company: a device that helps people take breaks from long stretches of work.
+
+### Project Description (How It Works)
+
+Nekobot gives break reminders every 20 minutes so you don't work for long stretches at a time. It reacts to touch and nudges, and shows facial expressions.
+
 Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
@@ -25,8 +32,9 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 ## 📬 Contact/Team
 
-> _List team members and contact emails or GitHub profiles._
-[@anool](https://github.com/Anool)
-> 
->
-> ---
+* [Maker's Asylum](https://github.com/MakersAsylumIndia)
+* [Anool](https://github.com/Anool)
+* [Kiaan Mathew](https://github.com/Kiaan511)
+* Neil Sancheti
+* Nimai Goenka
+* Pranav Remya Manoj

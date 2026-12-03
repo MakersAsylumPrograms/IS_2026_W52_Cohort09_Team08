@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4830" height="1620" viewBox="-2140.0 -140.0 4830.0 1620.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="-2140.0" y="-140.0" width="4830.0" height="1620.0" fill="#ffffff"/>
+<ellipse cx="-2070.0" cy="30.0" rx="50.0" ry="50.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="-1895.0,330.0 -1845.0,380.0 -1895.0,430.0 -1945.0,380.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-2120.0" y="350.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1780.0" y="350.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1955.0" y="220.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1960.0" y="-20.0" width="135.0" height="100.0" rx="15.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="-1582.5,-30.0 -1515.0,30.0 -1582.5,90.0 -1650.0,30.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1642.5" y="180.0" width="142.5" height="70.0" rx="10.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1631.25" y="290.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="-1235.0,-35.0 -1167.5,30.0 -1235.0,95.0 -1302.5,30.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1295.0" y="170.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1115.0" y="0.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="-755.0,-56.5 -660.0,30.0 -755.0,116.5 -850.0,30.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-820.0" y="185.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-560.0" y="0.0" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="-1465.0,360.0 -1405.0,420.0 -1465.0,480.0 -1525.0,420.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1525.0000000000002" y="530.0000000000002" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-1320.0" y="380.0" width="142.5" height="70.0" rx="10.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<ellipse cx="-710.0" cy="1201.2" rx="60.0" ry="40.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-580.0" y="1171.25" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="-338.75,1130.0 -267.5,1201.25 -338.75,1272.5 -410.0,1201.25" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-398.75" y="1351.25" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-190.0" y="1171.25" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-30.0" y="1000.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="270.0,970.0 330.0,1030.0 270.0,1090.0 210.0,1030.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="400.0,1000.0 500.0,1000.0 480.0,1060.0 380.0,1060.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="230.0,870.0 330.0,870.0 310.0,930.0 210.0,930.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-30.0" y="1130.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-790.0" y="830.0" width="560.0" height="240.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<line x1="-790.0" y1="830.0" x2="-230.0" y2="830.0" stroke="#000000"/>
+<rect x="-770.0" y="980.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-580.0" y="980.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-380.0" y="980.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-580.0" y="851.25" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="-141.25,910.0 -18.75,910.0 -38.75,990.0 -161.25,990.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-30.0" y="1400.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="-30.0" y="1290.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="230.0,1100.0 290.0,1160.0 230.0,1220.0 170.0,1160.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="390.0,1130.0 660.0,1130.0 640.0,1190.0 370.0,1190.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<ellipse cx="1430.0" cy="1171.2" rx="60.0" ry="40.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1560.0" y="1141.25" width="120.0" height="60.0" rx="9.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="1801.25,1100.0 1872.5,1171.25 1801.25,1242.5 1730.0,1171.25" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1741.25" y="1321.25" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1950.0" y="1141.25" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="2140.0" y="1140.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="2380.0,1110.0 2440.0,1170.0 2380.0,1230.0 2320.0,1170.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="2570.0,1140.0 2670.0,1140.0 2650.0,1200.0 2550.0,1200.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="2340.0,990.0 2440.0,990.0 2420.0,1050.0 2320.0,1050.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="2380.0,800.0 2451.25,871.25 2380.0,942.5 2308.75,871.25" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="2550.0" y="841.25" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<path d="M-2020.0,30.0 L-1960.0,30.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1845.0,380.0 L-1720.0,380.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1895.0,330.0 L-1895.0,250.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-2000.0,380.0 L-1945.0,380.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-2060.0,410.0 L-2060.0,560.0 L-1510.0,560.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1892.5,80.0 L-1892.5,160.0 L-2060.0,160.0 L-2060.0,350.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1580.0,90.0 L-1580.0,180.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1571.2,250.0 L-1571.2,290.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1235.6,95.0 L-1235.6,174.9 L-1236.3,174.9" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1167.9,31.3 L-1110.0,30.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-758.2,116.3 L-759.6,189.9" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-661.1,31.9 L-557.7,33.1" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1404.4,421.4 L-1320.0,420.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1466.2,476.5 L-1465.4,530.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1835.0,250.0 L-1750.0,250.0 L-1750.0,29.0 L-1650.7,29.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1515.0,30.1 L-1301.7,30.4" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1888.6,-19.2 L-1888.5,-120.0 L-755.0,-120.0 L-755.0,-56.5" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1248.7,380.0 L-1248.7,310.0 L-1463.9,310.0 L-1463.9,358.7" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-1571.2,350.0 L-1571.2,419.6 L-1521.9,419.6" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-650.0,1201.2 L-520.0,1201.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-710.0,1161.2 L-710.0,1010.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-460.0,1201.2 L-338.8,1201.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-338.8,1272.5 L-338.8,1381.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-267.5,1201.2 L-130.0,1201.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-130.0,1171.2 L-130.0,1032.0 L-28.0,1032.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-130.0,1171.2 L-130.0,1160.0 L-30.0,1160.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-130.0,1231.2 L-130.0,1430.0 L-30.0,1430.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-130.0,1231.2 L-130.0,1320.0 L-30.0,1320.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-398.8,1359.1 L-398.8,1243.7 L-711.3,1243.7" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M90.0,1030.0 L270.0,1030.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M330.0,1030.0 L440.0,1030.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M270.0,970.0 L270.0,900.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M90.0,1160.0 L230.0,1160.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-230.0,950.0 L-90.0,950.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-650.0,1010.0 L-520.0,1010.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-460.0,1010.0 L-320.0,1010.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-520.0,980.0 L-520.0,881.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M290.0,1160.0 L515.0,1160.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1490.0,1171.2 L1620.0,1171.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1680.0,1171.2 L1801.2,1171.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1801.2,1242.5 L1801.2,1351.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1872.5,1171.2 L2010.0,1171.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2070.0,1171.6 L2142.0,1172.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1741.2,1329.1 L1741.2,1213.7 L1428.7,1213.7" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2260.0,1170.0 L2380.0,1170.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2440.0,1170.0 L2610.0,1170.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2380.0,1110.0 L2380.0,1020.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2380.0,990.0 L2380.0,871.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2308.8,871.2 L2180.0,871.2 L2180.0,1020.0 L2320.0,1020.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2610.3,901.2 L2610.3,1140.0 L2612.9,1140.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M2451.2,871.2 L2610.0,871.2" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="-2070.0" y="26.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">The &quot;nekobot&quot;</text>
+<text x="-2070.0" y="40.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">powers on.</text>
+<text x="-1895.0" y="376.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Is light</text>
+<text x="-1895.0" y="390.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">present?</text>
+<text x="-2060.0" y="376.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Read lighting</text>
+<text x="-2060.0" y="390.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">using ldr</text>
+<text x="-1720.0" y="376.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Show a sleepy</text>
+<text x="-1720.0" y="390.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">face</text>
+<text x="-1895.0" y="246.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Show a happy</text>
+<text x="-1895.0" y="260.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">face</text>
+<text x="-1915.0" y="313.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="-1830.0" y="368.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="-1892.5" y="19.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Screen switches on</text>
+<text x="-1892.5" y="33.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and displays a</text>
+<text x="-1892.5" y="48.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">&quot;happy&quot; expression</text>
+<text x="-1582.5" y="26.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Is button A or B</text>
+<text x="-1582.5" y="40.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Pressed?</text>
+<text x="-1571.2" y="218.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">If A pressed</text>
+<text x="-1571.2" y="316.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Set a timer for</text>
+<text x="-1571.2" y="330.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">20 minutes</text>
+<text x="-1235.0" y="26.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check if Hungry =</text>
+<text x="-1235.0" y="40.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">TRUE?</text>
+<text x="-1235.0" y="196.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Then OUTPUT food</text>
+<text x="-1235.0" y="210.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">on screen</text>
+<text x="-1055.0" y="19.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">OUTPUT &quot;Nekobot</text>
+<text x="-1055.0" y="33.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">is not hungry</text>
+<text x="-1055.0" y="48.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">right now&quot;</text>
+<text x="-1255.0" y="128.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="-1137.5" y="8.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="-755.0" y="26.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check if time passed</text>
+<text x="-755.0" y="40.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">without motion &gt; 120 mins</text>
+<text x="-760.0" y="218.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Output sad face</text>
+<text x="-500.0" y="26.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Output happy</text>
+<text x="-500.0" y="40.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">face</text>
+<text x="-1465.0" y="416.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check if timer</text>
+<text x="-1465.0" y="430.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">is over?</text>
+<text x="-1465.0" y="549.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">OUTPUT: The 20</text>
+<text x="-1465.0" y="563.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">min timer has</text>
+<text x="-1465.0" y="578.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">elapsed&quot;</text>
+<text x="-1248.8" y="397.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">OUTPUT &quot;timer not</text>
+<text x="-1248.8" y="411.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">yet elapsed&quot;, time</text>
+<text x="-1248.8" y="425.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">on timer(that is</text>
+<text x="-1248.8" y="440.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">left)</text>
+<text x="-1362.0" y="408.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="-1485.0" y="503.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="-710.0" y="1197.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Power on</text>
+<text x="-710.0" y="1212.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">NekoBot</text>
+<text x="-520.0" y="1190.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Display a face -</text>
+<text x="-520.0" y="1204.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">two eyes and a</text>
+<text x="-520.0" y="1219.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">mouth</text>
+<text x="-338.8" y="1190.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Has the screen</text>
+<text x="-338.8" y="1204.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">turned on displayed</text>
+<text x="-338.8" y="1219.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">face?</text>
+<text x="-338.8" y="1370.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Turn off device</text>
+<text x="-338.8" y="1384.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and troubleshoot</text>
+<text x="-338.8" y="1399.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">/ debug</text>
+<text x="-130.0" y="1197.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Start function</text>
+<text x="-130.0" y="1212.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Loop</text>
+<text x="-230.0" y="1189.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="-308.8" y="1309.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="30.0" y="1033.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check LDR</text>
+<text x="270.0" y="1026.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Is Light</text>
+<text x="270.0" y="1040.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">detected?</text>
+<text x="440.0" y="1026.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Display Happy</text>
+<text x="440.0" y="1040.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Face</text>
+<text x="270.0" y="896.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Display Sleepy</text>
+<text x="270.0" y="910.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Face</text>
+<text x="350.0" y="1048.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="300.0" y="958.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="30.0" y="1163.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check Date</text>
+<text x="-710.0" y="1006.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Connect</text>
+<text x="-710.0" y="1020.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">SmartPhone</text>
+<text x="-520.0" y="1013.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Dashboard Opens</text>
+<text x="-320.0" y="1013.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Update Schedule</text>
+<text x="-520.0" y="884.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Add a Birthday</text>
+<text x="-90.0" y="946.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">Show a thinking face</text>
+<text x="-90.0" y="960.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">on screen</text>
+<text x="30.0" y="1426.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check time since</text>
+<text x="30.0" y="1440.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">last input</text>
+<text x="30.0" y="1323.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check Time</text>
+<text x="230.0" y="1149.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Is today&#x27;s date</text>
+<text x="230.0" y="1163.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">listed as a</text>
+<text x="230.0" y="1178.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">birthday?</text>
+<text x="515.0" y="1156.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">NekoBot comes with a birthday hat and says</text>
+<text x="515.0" y="1170.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">&quot;Hey it&#x27;s X&#x27;s birthday today!&quot;</text>
+<text x="1430.0" y="1167.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Power on</text>
+<text x="1430.0" y="1182.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">NekoBot</text>
+<text x="1620.0" y="1160.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Display a face -</text>
+<text x="1620.0" y="1174.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">two eyes and a</text>
+<text x="1620.0" y="1189.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">mouth</text>
+<text x="1801.2" y="1160.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Has the screen</text>
+<text x="1801.2" y="1174.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">turned on displayed</text>
+<text x="1801.2" y="1189.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">face?</text>
+<text x="1801.2" y="1340.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Turn off device</text>
+<text x="1801.2" y="1354.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and troubleshoot</text>
+<text x="1801.2" y="1369.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">/ debug</text>
+<text x="2010.0" y="1167.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Start function</text>
+<text x="2010.0" y="1182.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Loop</text>
+<text x="1910.0" y="1159.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="1831.2" y="1279.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="2200.0" y="1173.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check LDR</text>
+<text x="2380.0" y="1166.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Is Light</text>
+<text x="2380.0" y="1180.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">detected?</text>
+<text x="2610.0" y="1166.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Display Happy</text>
+<text x="2610.0" y="1180.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Face</text>
+<text x="2380.0" y="1016.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Display Sleepy</text>
+<text x="2380.0" y="1030.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Face</text>
+<text x="2500.0" y="1158.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="2410.0" y="1088.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="2380.0" y="867.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">If input detected on</text>
+<text x="2380.0" y="882.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Motion Sensor</text>
+<text x="2610.0" y="867.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">NekoBots yawns</text>
+<text x="2610.0" y="882.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and wakes up</text>
+<text x="2210.0" y="948.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+<text x="2500.0" y="845.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<text x="2100.0" y="927.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Sleepy Neko</text>
+<text x="2100.0" y="941.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Doesn&#x27;t react to</text>
+<text x="2100.0" y="955.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">anything except</text>
+<text x="2100.0" y="970.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">motion sensor.</text>
+</svg>
