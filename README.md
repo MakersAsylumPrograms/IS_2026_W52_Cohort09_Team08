@@ -36,4 +36,4 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 * [Kiaan Mathew](https://github.com/Kiaan511)
 * [Neil Sancheti](https://github.com/NeilOnTop77)
 * Nimai Goenka
-* Pranav Remya Manoj
+* [Pranav Remya Manoj](https://github.com/physicalears)
